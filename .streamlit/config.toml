@@ -1,0 +1,6 @@
+[server]
+# 與 API 限制一致：PDF 最大 24 MB，圖片 5 MB。
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
