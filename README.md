@@ -49,4 +49,4 @@ Tests run without network access or API keys; the AI clients are replaced with f
 
 ## License
 
-Not yet chosen.
+[MIT](LICENSE)

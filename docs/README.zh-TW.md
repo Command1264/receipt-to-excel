@@ -89,3 +89,7 @@ ollama pull qwen2.5vl:7b
 - 手寫、嚴重模糊或反光的單據，AI 可能讀錯或讀不到；合理性檢查只能抓出數字對不上的情況，抓不到「讀錯但剛好對得上」的錯誤。
 - Claude 單張圖片上限 5 MB，PDF 上限 24 MB；Ollama 只讀 PDF 前 4 頁。
 - 本機 Ollama 模型的中文辨識準確度通常低於 Claude，且需要足夠的 GPU 或記憶體。
+
+## 授權
+
+[MIT](../LICENSE)
